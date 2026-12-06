@@ -209,7 +209,7 @@ document.addEventListener('click', async e => {
   else if (a === 'notif') {
     if (!('Notification' in window)) return alert('Pelayar ini tidak menyokong notifikasi.');
     const p = await Notification.requestPermission();
-    if (p === 'granted') notify('Rumahku 🏡', 'Notifikasi sudah aktif!');
+    if (p === 'granted') notify('Mi Casa 🏡', 'Notifikasi sudah aktif!');
     else alert('Notifikasi tidak dibenarkan. Boleh ubah dalam tetapan pelayar.');
   }
 });

@@ -1,9 +1,9 @@
 {
-  "name": "Rumahku",
-  "short_name": "Rumahku",
+  "name": "Mi Casa",
+  "short_name": "Mi Casa",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fff5f8",
-  "theme_color": "#ffd6e7",
+  "background_color": "#f4efe4",
+  "theme_color": "#DCC8A3",
   "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }
