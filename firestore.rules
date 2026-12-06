@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Hanya 2 emel ini boleh baca/tulis. GANTI dengan emel suami & isteri.
+    function allowed() {
+      return request.auth != null
+        && request.auth.token.email_verified in [true, false]
+        && request.auth.token.email in ['suami@contoh.com', 'isteri@contoh.com'];
+    }
+    match /{document=**} {
+      allow read, write: if allowed();
+    }
+  }
+}
